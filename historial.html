@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historial de Intentos</title>
+
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="./assets/css/historial.css">
+</head>
+<body>
+
+    <navbar-component
+        title="Historial de Intentos"
+    ></navbar-component>
+
+    <main class="history-container">
+
+        <div class="history-card">
+
+            <h2>Resultados Guardados</h2>
+
+            <div id="historyContent"></div>
+
+            <div class="history-actions">
+
+                <button
+                    id="clearHistory"
+                    class="btn-clear"
+                >
+                    Limpiar Historial
+                </button>
+
+                <a
+                    href="./dashboard.html"
+                    class="btn-dashboard"
+                >
+                    Volver al Dashboard
+                </a>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <script
+        type="module"
+        src="./js/components/navbar.js"
+    ></script>
+
+    <script
+        type="module"
+        src="./js/historial/historial.js"
+    ></script>
+
+</body>
+</html>

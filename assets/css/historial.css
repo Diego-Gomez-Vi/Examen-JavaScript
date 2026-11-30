@@ -1,0 +1,62 @@
+.history-container {
+    display: flex;
+    justify-content: center;
+    padding: 2rem;
+}
+
+.history-card {
+    width: 100%;
+    max-width: 1100px;
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,.1);
+}
+
+.history-card h2 {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.history-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.history-table th,
+.history-table td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+.history-table th {
+    background: #2563eb;
+    color: white;
+}
+
+.history-actions {
+    margin-top: 2rem;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.btn-clear {
+    background: #dc2626;
+    color: white;
+    border: none;
+    padding: .8rem 1.2rem;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btn-clear:hover {
+    opacity: .85;
+}
+
+.empty-history {
+    text-align: center;
+    font-size: 1.1rem;
+    padding: 2rem;
+}

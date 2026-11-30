@@ -35,6 +35,33 @@ percentageResult.textContent =
 requiredPercentage.textContent =
     `Porcentaje requerido: ${result.porcentajeRequerido}%`;
 
+const historial =
+    JSON.parse(localStorage.getItem("examHistory")) || [];
+
+const ultimoIntento = historial[historial.length - 1];
+
+if (
+    !ultimoIntento ||
+    ultimoIntento.estudiante !== result.estudiante ||
+    ultimoIntento.examen !== result.examen ||
+    ultimoIntento.porcentaje !== result.porcentaje
+) {
+    historial.push({
+        estudiante: result.estudiante,
+        examen: result.examen,
+        correctas: result.correctas,
+        total: result.total,
+        porcentaje: result.porcentaje,
+        aprobado: result.aprobado,
+        fecha: new Date().toLocaleString()
+    });
+
+    localStorage.setItem(
+        "examHistory",
+        JSON.stringify(historial)
+    );
+}
+
 if (result.aprobado) {
 
     approvalResult.innerHTML = `
