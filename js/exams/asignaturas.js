@@ -11,11 +11,11 @@ if (!currentSession) {
     window.location.href = "./index.html";
 }
 
-const examForm =
-    document.getElementById("examForm");
+const asigForm =
+    document.getElementById("asigForm");
 
-const examsTableBody =
-    document.getElementById("examsTableBody");
+const asigTableBody =
+    document.getElementById("asigTableBody");
 
 const submitExamBtn =
     document.getElementById("submitExamBtn");
@@ -26,11 +26,11 @@ function renderExams() {
 
     const exams = getExams();
 
-    examsTableBody.innerHTML = "";
+    asigTableBody.innerHTML = "";
 
     exams.forEach(exam => {
 
-        examsTableBody.innerHTML += `
+        asigTableBody.innerHTML += `
             <tr>
                 <td>${exam.codigo}</td>
                 <td>${exam.titulo}</td>
@@ -110,7 +110,7 @@ function renderExams() {
             );
 
             window.location.href =
-                "./preguntas.html";
+                "./gestion_asignaturas.html";
 
         });
 
@@ -164,7 +164,7 @@ function editExam(examCode) {
         "Actualizar Examen";
 }
 
-examForm.addEventListener("submit", (event) => {
+asigForm.addEventListener("submit", (event) => {
 
     event.preventDefault();
 
@@ -239,7 +239,7 @@ examForm.addEventListener("submit", (event) => {
 
     renderExams();
 
-    examForm.reset();
+    asigForm.reset();
 
 });
 
