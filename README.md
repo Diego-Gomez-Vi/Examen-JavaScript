@@ -454,4 +454,4 @@ Este proyecto permitió aplicar los conocimientos adquiridos durante el módulo 
 - Programación orientada a componentes.
 - Persistencia de información.
 - Creación de interfaces dinámicas.
-- Desarrollo completo de una aplicación web 
+- Desarrollo completo de una aplicación web.
